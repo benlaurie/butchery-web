@@ -1,0 +1,10 @@
+# Cloudflare Worker that serves the static site in ./public. This is the
+# STAGING site: in the Cloudflare dashboard it is connected to this repo
+# (Git integration, deploy command `npx wrangler deploy`), so it deploys
+# on every push to main. There is no production environment yet.
+# Run `npx wrangler dev` to preview it locally before pushing.
+name = "welland-butchery"
+compatibility_date = "2026-12-11"
+
+[assets]
+directory = "./public"
