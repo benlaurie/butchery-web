@@ -25,7 +25,7 @@ wrangler.toml              Cloudflare Worker config for the staging site
 
 The site deploys to Cloudflare as a Worker that serves `public/` as static files. Nothing outside `public/` is published.
 
-- **Deploys.** In the Cloudflare dashboard, the Worker `welland-butchery` is connected to this repo's GitHub `main` branch, with deploy command `npx wrangler deploy`. Every push to `main` deploys, so don't push work in progress.
+- **Deploys.** In the Cloudflare dashboard, the Worker `butchery-web` is connected to this repo's GitHub `main` branch, with deploy command `npx wrangler deploy`. Every push to `main` deploys, so don't push work in progress.
 - **Local preview.** `npx wrangler dev` serves the site at http://localhost:8787 exactly as Cloudflare will.
 - **Addresses.** Cloudflare drops `.html`: `/recipes.html` redirects to `/recipes`, and `/modern/` is the modern home page.
 - **Search engines.** Staging sends `X-Robots-Tag: noindex` (`public/_headers`) and a `robots.txt` that disallows everything. Remove both when the site goes live on the shop's own domain.
