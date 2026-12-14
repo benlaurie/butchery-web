@@ -24,7 +24,8 @@
   --wood-dark: #4f4438;
   --wood: #6e6152;
 
-  --font-blackletter: "New Rocker", "Old English Text MT", serif;
+  /* Lettering from the shop sign: spaced serif capitals */
+  --font-sign: "Libre Baskerville", Georgia, "Times New Roman", serif;
   --font-display: "Libre Baskerville", Georgia, "Times New Roman", serif;
   --font-body: "EB Garamond", Garamond, Georgia, serif;
 
@@ -174,8 +175,8 @@ p { margin: 0 0 1em; }
 .brand__mark { width: 2.6rem; height: 2.6rem; color: var(--gold-400); }
 .brand__text { display: flex; flex-direction: column; line-height: 1; }
 .brand__name {
-  font-family: var(--font-blackletter);
-  font-size: 1.9rem;
+  font-family: var(--font-sign);
+  font-size: 1.35rem;
   color: var(--cream-100);
 }
 .brand__sub {
@@ -272,15 +273,15 @@ p { margin: 0 0 1em; }
 .hero__title { display: flex; flex-direction: column; align-items: center; }
 .hero__name,
 .hero__trade {
-  font-family: var(--font-blackletter);
+  font-family: var(--font-sign);
   color: var(--cream-100);
   text-shadow:
     0 1px 0 var(--gold-300),
     0 3px 0 var(--gold-700),
     0 6px 18px rgba(0, 0, 0, .55);
 }
-.hero__name  { font-size: clamp(3.6rem, 11vw, 7.5rem); line-height: .95; }
-.hero__trade { font-size: clamp(1.7rem, 4.6vw, 3.2rem); margin-top: .2rem; }
+.hero__name  { font-size: clamp(2.6rem, 8.5vw, 5.6rem); line-height: 1; }
+.hero__trade { font-size: clamp(1.05rem, 3.2vw, 2.1rem); margin-top: .5rem; color: var(--gold-300); }
 
 .hero__tag {
   font-family: var(--font-display);
@@ -538,7 +539,10 @@ p { margin: 0 0 1em; }
   font-size: 1rem;
 }
 .site-footer__inner p { margin: 0; }
-.site-footer__brand { font-family: var(--font-blackletter); font-size: 1.4rem; color: var(--cream-100); }
+.brand__name, .hero__name, .hero__trade, .site-footer__brand, .page-hero__title {
+  font-weight: 700; text-transform: uppercase; letter-spacing: .06em;
+}
+.site-footer__brand { font-family: var(--font-sign); font-size: 1.1rem; color: var(--cream-100); }
 .site-footer a { text-decoration: none; color: var(--gold-300); }
 .site-footer a:hover { text-decoration: underline; }
 
@@ -580,8 +584,8 @@ p { margin: 0 0 1em; }
   color: var(--gold-400);
 }
 .page-hero__title {
-  font-family: var(--font-blackletter);
-  font-size: clamp(2.6rem, 7.5vw, 5rem);
+  font-family: var(--font-sign);
+  font-size: clamp(1.9rem, 5vw, 3.6rem);
   line-height: 1.05;
   color: var(--cream-100);
   text-shadow: 0 1px 0 var(--gold-300), 0 3px 0 var(--gold-700), 0 6px 18px rgba(0, 0, 0, .55);

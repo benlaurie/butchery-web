@@ -30,7 +30,7 @@ The site deploys to Cloudflare as a Worker that serves `public/` as static files
 - **Addresses.** Cloudflare drops `.html`: `/recipes.html` redirects to `/recipes`, and `/modern/` is the modern home page.
 - **Search engines.** Staging sends `X-Robots-Tag: noindex` (`public/_headers`) and a `robots.txt` that disallows everything. Remove both when the site goes live on the shop's own domain.
 
-Fonts come from Google Fonts: New Rocker (blackletter, as on the flyer; chosen over UnifrakturMaguntia, whose W reads as a B), Libre Baskerville (serif capitals, as on the sign) and EB Garamond (body text).
+Fonts come from Google Fonts. The name and page titles copy the shop sign: Libre Baskerville Bold in spaced capitals, with "Venison & Butchery" in gold. Libre Baskerville also sets the other headings, and EB Garamond the body text. The flyer's blackletter was tried and dropped: in the Fraktur fonts the W reads as a B, and Cloister Black, which matches the flyer, still wasn't quite right.
 
 ## Before launch
 
