@@ -176,6 +176,7 @@ figure { margin: 0; }
 .site-nav ul { display: flex; gap: 1.75rem; }
 .site-nav ul a {
   font-size: .95rem; font-weight: 500;
+  white-space: nowrap;
   text-decoration: none;
   color: var(--ink-2);
   transition: color .2s;
@@ -468,6 +469,54 @@ figure { margin: 0; }
 }
 .commitment p:last-child { margin-bottom: 0; color: var(--on-dark-muted); }
 
+/* ---------- Deer management ---------- */
+
+.team, .ammo {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: clamp(2rem, 6vw, 6rem);
+  align-items: start;
+}
+.ammo .h2 em, .area__text em { font-style: italic; font-weight: 400; }
+.ammo .h2 em { color: #d9a394; }
+.ammo__text { font-size: clamp(1.05rem, 1.5vw, 1.2rem); color: var(--on-dark-muted); margin-bottom: 2.5rem; }
+.ammo__stat {
+  display: grid; gap: .4rem;
+  margin: 0; padding-top: 1.5rem;
+  border-top: 1px solid var(--on-dark);
+}
+.ammo__stat-num {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -.02em;
+}
+.ammo__stat-label { color: var(--on-dark-muted); font-size: .95rem; }
+
+.area__text {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+  line-height: 1.1;
+  letter-spacing: -.015em;
+}
+.area__text em { color: var(--accent); }
+
+.creds { margin: 2rem 0 0; }
+
+.enquiry { padding-top: 1.5rem; border-top: 1px solid var(--ink); }
+.enquiry__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  font-style: italic; font-weight: 400;
+  margin-bottom: .9rem;
+}
+.enquiry p { color: var(--ink-2); }
+.enquiry .btn { margin-top: .5rem; }
+.enquiry__sign { margin: 1.75rem 0 0; font-size: .95rem; }
+.enquiry__sign strong { color: var(--ink); }
+
 /* ---------- Recipes teaser ---------- */
 
 .teaser {
@@ -682,7 +731,7 @@ figure { margin: 0; }
 
 /* ---------- Responsive ---------- */
 
-@media (max-width: 1040px) {
+@media (max-width: 1100px) {
   .nav-toggle { display: block; }
   .site-nav {
     position: absolute; left: 0; right: 0; top: 100%;
@@ -713,7 +762,7 @@ figure { margin: 0; }
 
   .about { grid-template-columns: 1fr; }
   .about__media { order: -1; }
-  .mission__top, .commitment { grid-template-columns: 1fr; }
+  .mission__top, .commitment, .team, .ammo { grid-template-columns: 1fr; }
   .reasons { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .tips-grid { grid-template-columns: 1fr; }
   .range { grid-template-columns: repeat(2, minmax(0, 1fr)); }
